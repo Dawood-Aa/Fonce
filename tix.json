@@ -1582,5 +1582,16 @@
     "tickets": 1,
     "yearMonth": "2026-05",
     "timestamp": "2026-05-16T23:11:56.706Z"
-  }
+  },
+  { "chatterName": "Adi", "modelName": "", "fanName": "", "amount": 1250, "tickets": 4, "yearMonth": "2026-11", "timestamp": "2026-11-28T12:00:00.000Z" },
+  { "chatterName": "Flackko", "modelName": "", "fanName": "", "amount": 750, "tickets": 2, "yearMonth": "2026-11", "timestamp": "2026-11-28T12:00:00.000Z" },
+  { "chatterName": "Joudy", "modelName": "", "fanName": "", "amount": 1250, "tickets": 4, "yearMonth": "2026-11", "timestamp": "2026-11-28T12:00:00.000Z" },
+  { "chatterName": "Arc", "modelName": "", "fanName": "", "amount": 1000, "tickets": 3, "yearMonth": "2026-11", "timestamp": "2026-11-28T12:00:00.000Z" },
+  { "chatterName": "Sofia", "modelName": "", "fanName": "", "amount": 1000, "tickets": 3, "yearMonth": "2026-11", "timestamp": "2026-11-28T12:00:00.000Z" },
+  { "chatterName": "Shiela", "modelName": "", "fanName": "", "amount": 1250, "tickets": 4, "yearMonth": "2026-11", "timestamp": "2026-11-28T12:00:00.000Z" },
+  { "chatterName": "Kurt", "modelName": "", "fanName": "", "amount": 750, "tickets": 2, "yearMonth": "2026-11", "timestamp": "2026-11-28T12:00:00.000Z" },
+  { "chatterName": "Anthony", "modelName": "", "fanName": "", "amount": 1500, "tickets": 5, "yearMonth": "2026-11", "timestamp": "2026-11-28T12:00:00.000Z" },
+  { "chatterName": "Zade", "modelName": "", "fanName": "", "amount": 5500, "tickets": 21, "yearMonth": "2026-11", "timestamp": "2026-11-28T12:00:00.000Z" },
+  { "chatterName": "Kael", "modelName": "", "fanName": "", "amount": 1250, "tickets": 4, "yearMonth": "2026-11", "timestamp": "2026-11-28T12:00:00.000Z" },
+  { "chatterName": "Ritchelle", "modelName": "", "fanName": "", "amount": 500, "tickets": 1, "yearMonth": "2026-11", "timestamp": "2026-11-28T12:00:00.000Z" }
 ]
