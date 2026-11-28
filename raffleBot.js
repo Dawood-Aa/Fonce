@@ -18,8 +18,8 @@ const RAFFLE_CHANNEL_ID = "1451571418138673215";
 const RAFFLE_CHANNEL_NAME = "⭐monthly-raffle-tickets⭐";
 const DATA_FILE = path.join(__dirname, "tix.json");
 const EST_TZ = "America/New_York";
-const GITHUB_OWNER = process.env.RAFFLE_GITHUB_OWNER || null;
-const GITHUB_REPO = process.env.RAFFLE_GITHUB_REPO || null;
+const GITHUB_OWNER = process.env.GITHUB_OWNER || null;
+const GITHUB_REPO = process.env.GITHUB_REPO || null;
 const GITHUB_PATH = process.env.RAFFLE_GITHUB_PATH || "tix.json";
 const octokit = new Octokit({ auth: process.env.GITHUB_TOKEN });
 
